@@ -1,0 +1,120 @@
+/* Smart Traffic Monitor - Dark Control Room Theme */
+
+:root {
+  --bg-primary: #090d12;
+  --bg-secondary: #111722;
+  --bg-elevated: #17202e;
+  --border-subtle: #243042;
+  --text-primary: #f1f5f9;
+  --text-muted: #94a3b8;
+  --accent-green: #00e676;
+  --accent-red: #ff3b30;
+  --accent-amber: #ffb800;
+  --accent-cyan: #00ceeb;
+}
+
+.stApp {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+section[data-testid="stSidebar"] {
+  background-color: #0c1118;
+  border-right: 1px solid var(--border-subtle);
+}
+
+section[data-testid="stSidebar"] * {
+  color: var(--text-primary);
+}
+
+/* Metric & KPI cards */
+div[data-testid="stMetric"] {
+  background: linear-gradient(145deg, #121924, #0e141d);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+div[data-testid="stMetricLabel"] {
+  color: var(--text-muted) !important;
+  font-size: 0.78rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+div[data-testid="stMetricValue"] {
+  color: var(--text-primary) !important;
+  font-weight: 700 !important;
+}
+
+/* Containers and buttons */
+.stButton > button {
+  border-radius: 8px;
+  font-weight: 600;
+  border: 1px solid #2b3a4f;
+  background-color: #16202e;
+  color: #f1f5f9;
+  transition: all 0.15s ease-in-out;
+}
+
+.stButton > button:hover {
+  border-color: var(--accent-cyan);
+  background-color: #1c293b;
+}
+
+.stButton > button[kind="primary"] {
+  background: linear-gradient(135deg, #00c853, #009640);
+  border-color: #00e676;
+  color: #04120a;
+}
+
+/* Section cards */
+.stm-card {
+  background: #111722;
+  border: 1px solid #243042;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+.stm-section-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #94a3b8;
+  margin-bottom: 8px;
+}
+
+.stm-badge-green {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background: rgba(0, 230, 118, 0.14);
+  color: #00e676;
+  border: 1px solid rgba(0, 230, 118, 0.35);
+}
+
+.stm-badge-amber {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background: rgba(255, 184, 0, 0.14);
+  color: #ffb800;
+  border: 1px solid rgba(255, 184, 0, 0.35);
+}
+
+.stm-badge-red {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background: rgba(255, 59, 48, 0.15);
+  color: #ff4d43;
+  border: 1px solid rgba(255, 59, 48, 0.4);
+}
